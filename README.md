@@ -1,3 +1,8 @@
+## 🌐 Live Demo
+You can view the live store here: https://luminas-gadgetes.myshopify.com/
+
+**Visitor Password:** `Test@123`
+
 # Lumina's Gadgets - Shopify Store Prototype
 This repository contains the theme export and configuration files for **Lumina's Gadgets**, a premium e-commerce store built as part of an internship assignment for **Digital Heroes**.
 
